@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paw Portion | Smart Feeding</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff5f9;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#ffffff;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 15px rgba(255,105,180,0.15);
+}
+
+header h1{
+    color:#ff4da6;
+}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#ff66b2;
+    font-weight:500;
+}
+
+/* HERO WITH CARTOON PETS */
+.hero{
+    padding:140px 10%;
+    text-align:center;
+    color:#ff1a8c;
+    background:url("paws.png") center/contain no-repeat;
+    background-color:#ffe6f2;
+}
+
+.hero h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+/* BUTTON */
+.btn{
+    padding:12px 25px;
+    border:none;
+    background:#ff4da6;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+    margin:5px;
+    box-shadow:0 4px 15px rgba(255,105,180,0.4);
+}
+
+.btn:hover{
+    background:#ff1a8c;
+    transform:scale(1.05);
+}
+
+/* SECTIONS */
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:32px;
+    color:#ff4da6;
+}
+
+/* CARDS */
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    width:280px;
+    box-shadow:0 10px 30px rgba(255,105,180,0.15);
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* DASHBOARD */
+.dashboard{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    max-width:700px;
+    margin:auto;
+    box-shadow:0 10px 30px rgba(255,105,180,0.15);
+}
+
+.dashboard input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:10px;
+    border:1px solid #ffb3d9;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:10px;
+    border-bottom:1px solid #ffd6ec;
+    text-align:center;
+}
+
+/* PROGRESS BAR */
+.progress-container{
+    background:#ffe6f2;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:20px;
+}
+
+.progress-bar{
+    height:20px;
+    width:70%;
+    background:#ff4da6;
+    color:white;
+    text-align:center;
+    line-height:20px;
+    transition:0.5s;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#ff4da6;
+    color:white;
+    margin-top:60px;
+}
+
+/* FADE IN */
+.fade-in{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 1s ease;
+}
+
+.fade-in.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* FLOATING ELEMENTS */
+.floating{
+    position:fixed;
+    font-size:40px;
+    animation:float 4s ease-in-out infinite;
+    opacity:0.7;
+    pointer-events:none;
+}
+
+@keyframes float{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-25px);}
+    100%{transform:translateY(0px);}
+}
+
+.f1{top:20%; left:5%;}
+.f2{top:60%; left:90%;}
+.f3{top:75%; left:15%;}
+.f4{top:30%; left:85%;}
+.f5{top:50%; left:50%;}
+.f6{top:10%; left:70%;}
+
+@media(max-width:768px){
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- FLOATING CUTE ELEMENTS -->
+<div class="floating f1">🐶</div>
+<div class="floating f2">🐾</div>
+<div class="floating f3">🐱</div>
+<div class="floating f4">🎀</div>
+<div class="floating f5">🦴</div>
+<div class="floating f6">🎾</div>
+
+<header>
+    <h1>Paw Portion</h1>
+    <nav>
+        <a href="#models">Models</a>
+        <a href="#features">Features</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="shop.html">Shop</a>
+    </nav>
+</header>
+
+<section class="hero fade-in">
+    <h2>Smart Feeding. Healthier Pets.</h2>
+    <p>Control feeding schedules and portion sizes in grams — anytime, anywhere.</p>
+    <button class="btn" onclick="document.getElementById('models').scrollIntoView()">Explore Models</button>
+</section>
+
+<section id="models" class="fade-in">
+    <h2 class="section-title">Our Models</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Basic – ₹3000</h3>
+            <p>Timer-based feeding</p>
+            <p>Manual feed</p>
+            <p>WiFi enabled</p>
+        </div>
+        <div class="card">
+            <h3>Plus – ₹4000</h3>
+            <p>Gram portion control</p>
+            <p>Multiple schedules</p>
+            <p>Feeding history</p>
+        </div>
+        <div class="card">
+            <h3>Pro – ₹5000</h3>
+            <p>Low food alerts</p>
+            <p>Pet profile mode</p>
+            <p>Advanced dashboard</p>
+        </div>
+    </div>
+</section>
+
+<section id="features" class="fade-in">
+    <h2 class="section-title">Key Features</h2>
+    <div class="cards">
+        <div class="card">Programmable Feeding Schedule</div>
+        <div class="card">Exact Gram Portion Control</div>
+        <div class="card">Feed Now Button</div>
+        <div class="card">Low Food Alerts</div>
+        <div class="card">Feeding History Log</div>
+        <div class="card">Suitable for Cats & Dogs</div>
+    </div>
+</section>
+
+<section id="dashboard" class="fade-in">
+    <h2 class="section-title">Dashboard Demo</h2>
+    <div class="dashboard">
+        <input type="time" id="timeInput">
+        <input type="number" id="gramsInput" placeholder="Enter grams">
+        <button class="btn" onclick="feedNow()">Feed Now</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Grams</th>
+                </tr>
+            </thead>
+            <tbody id="historyTable"></tbody>
+        </table>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="foodBar">70%</div>
+        </div>
+    </div>
+</section>
+
+<footer class="fade-in">
+    Because your pet deserves consistent care 🐾
+</footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+    });
+});
+document.querySelectorAll(".fade-in").forEach(el=>observer.observe(el));
+
+function feedNow(){
+    const grams=document.getElementById("gramsInput").value;
+    if(grams){
+        const row=document.getElementById("historyTable").insertRow();
+        row.insertCell(0).innerHTML=new Date().toLocaleDateString();
+        row.insertCell(1).innerHTML=new Date().toLocaleTimeString();
+        row.insertCell(2).innerHTML=grams+"g";
+
+        let bar=document.getElementById("foodBar");
+        let current=parseInt(bar.innerText);
+        if(current>10){
+            current-=10;
+            bar.style.width=current+"%";
+            bar.innerText=current+"%";
+        }
+    }
+}
+</script>
+
+</body>
+</html>

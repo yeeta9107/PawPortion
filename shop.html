@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paw Portion | Shop</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#fff5f9;
+    color:#5a5a5a;
+}
+
+header{
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    box-shadow:0 4px 20px rgba(231,84,128,0.08);
+}
+
+header h1{
+    font-family:'Playfair Display', serif;
+    color:#e75480;
+}
+
+nav a{
+    margin-left:25px;
+    text-decoration:none;
+    color:#e75480;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-family:'Playfair Display', serif;
+    font-size:40px;
+    color:#e75480;
+    margin-bottom:60px;
+}
+
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    justify-content:center;
+}
+
+.product{
+    background:white;
+    width:300px;
+    border-radius:30px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(231,84,128,0.08);
+    transition:0.4s;
+}
+
+.product:hover{
+    transform:translateY(-8px);
+}
+
+.product img{
+    width:100%;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+.price{
+    font-weight:500;
+    margin:10px 0;
+    color:#e75480;
+}
+
+.btn{
+    padding:10px 25px;
+    border:none;
+    background:#e75480;
+    color:white;
+    border-radius:40px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#d64570;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#e75480;
+    color:white;
+    margin-top:80px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Paw Portion</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+    </nav>
+</header>
+
+<section>
+    <h2 class="section-title">Shop Paw Portion</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="basic.png" alt="Basic Model">
+            <h3>Basic Model</h3>
+            <p>Smart timer feeding</p>
+            <div class="price">₹3000</div>
+            <button class="btn">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="plus.png" alt="Plus Model">
+            <h3>Plus Model</h3>
+            <p>Gram control + history</p>
+            <div class="price">₹4000</div>
+            <button class="btn">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <img src="pro.png" alt="Pro Model">
+            <h3>Pro Model</h3>
+            <p>Advanced smart features</p>
+            <div class="price">₹5000</div>
+            <button class="btn">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    Designed with love for happy pets 🐾
+</footer>
+
+</body>
+</html>
